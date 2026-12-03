@@ -125,7 +125,7 @@ A full-stack parcel delivery application for managing parcel bookings and delive
 <h3 align="center">🛍️ MochiMart – E-commerce Platform</h3>
 <div align="center">
 <a href="https://github.com/tanbir78/mochimart-online-store">
-<img src="assets/MochiMart.png" alt="MochiMart – E-commerce Platform"/>
+<img src="assets/MochiMart2.png" alt="MochiMart – E-commerce Platform"/>
 </a>
 </div>
 <p align="center">
