@@ -121,12 +121,11 @@ A full-stack parcel delivery application for managing parcel bookings and delive
 </p>
 </td>
 
-
 <td width="50%">
-<h3 align="center">📦 Quick Parcel Delivery</h3>
+<h3 align="center">🛍️ MochiMart – E-commerce Platform</h3>
 <div align="center">
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tanbir78&repo=quick-parcel-delivery-client&theme=tokyonight&hide_border=true" alt="Quick Parcel Delivery"/>
+<a href="https://quick-parcel-delivery.web.app">
+<img src="assets/parcel-delivery.png" alt="Quick Parcel Delivery"/>
 </a>
 </div>
 <p align="center">
@@ -138,7 +137,7 @@ A full-stack parcel delivery application for managing parcel bookings and delive
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
 </p>
 <p align="center">
-<a href="YOUR_PROJECT_2_LIVE_URL">Live Demo</a> •
+<a href="https://quick-parcel-delivery.web.app">Live Demo</a> •
 <a href="https://github.com/tanbir78/quick-parcel-delivery-client">Frontend</a> •
 <a href="https://github.com/tanbir78/quick-parcel-delivery-server">Backend</a>
 </p>
