@@ -124,22 +124,22 @@ A full-stack parcel delivery application for managing parcel bookings and delive
 <td width="50%">
 <h3 align="center">🛍️ MochiMart – E-commerce Platform</h3>
 <div align="center">
-<a href="https://quick-parcel-delivery.web.app">
-<img src="assets/parcel-delivery.png" alt="Quick Parcel Delivery"/>
+<a href="https://github.com/tanbir78/mochimart-online-store">
+<img src="assets/MochiMart.png" alt="MochiMart – E-commerce Platform"/>
 </a>
 </div>
 <p align="center">
-A full-stack parcel delivery application for managing parcel bookings and delivery operations.
+Customers can explore products, manage carts, place orders, track deliveries, and submit product reviews.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 </p>
 <p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-</p>
-<p align="center">
-<a href="https://quick-parcel-delivery.web.app">Live Demo</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">Frontend</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-server">Backend</a>
+<!-- <a href="">Live Demo</a> • -->
+<a href="https://github.com/tanbir78/mochimart-online-store">Frontend+Backend</a> 
 </p>
 </td>
 </tr>
