@@ -138,7 +138,7 @@ Customers can explore products, manage carts, place orders, track deliveries, an
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 </p>
 <p align="center">
-<!-- <a href="">Live Demo</a> • -->
+<a href="">Live Demo</a> •
 <a href="https://github.com/tanbir78/mochimart-online-store">Frontend+Backend</a> 
 </p>
 </td>
@@ -146,46 +146,63 @@ Customers can explore products, manage carts, place orders, track deliveries, an
   
 <tr>
 <td width="50%">
-<h3 align="center">📦 Quick Parcel Delivery</h3>
+<h3 align="center">📋 TaskFlow – Project Management SaaS</h3>
 <div align="center">
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tanbir78&repo=quick-parcel-delivery-client&theme=tokyonight&hide_border=true" alt="Quick Parcel Delivery"/>
+<a href="https://github.com/tanbir78/taskflow-saas">
+<img src="assets/TaskFlow.png" alt="TaskFlow – Project Management SaaS"/>
 </a>
 </div>
 <p align="center">
-A full-stack parcel delivery application for managing parcel bookings and delivery operations.
+A full-stack project management platform for managing workspaces, projects, tasks, and team collaboration.
+
+  <p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 </p>
+  
 <p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-</p>
-<p align="center">
-<a href="YOUR_PROJECT_2_LIVE_URL">Live Demo</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">Frontend</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-server">Backend</a>
+<a href="">Live Demo</a> •
+<a href="https://github.com/tanbir78/taskflow-saas">Frontend+Backend</a>
 </p>
 </td>
 
 <td width="50%">
-<h3 align="center">📦 Quick Parcel Delivery</h3>
+<h3 align="center">🛡️ AgentGate – AI Agent Governance Platform</h3>
 <div align="center">
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=tanbir78&repo=quick-parcel-delivery-client&theme=tokyonight&hide_border=true" alt="Quick Parcel Delivery"/>
+<a href="https://github.com/tanbir78/agentgate">
+<img src="assets/AgentGate.png" alt="AgentGate – AI Agent Governance Platform"/>
 </a>
 </div>
 <p align="center">
-A full-stack parcel delivery application for managing parcel bookings and delivery operations.
+An enterprise-grade governance gateway for AI agents that provides secure tool execution, policy-based access control, agent identity management, approval workflows, and real-time audit logging.
+
 </p>
+
 <p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+  <a href="https://spring.io/projects/spring-boot">
+    <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+  </a>
+  <a href="https://www.oracle.com/java/">
+    <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+  </a>
+  <a href="https://redis.io/">
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
+  </a>
+  <a href="https://www.docker.com/">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+  </a>
 </p>
+
+
 <p align="center">
-<a href="YOUR_PROJECT_2_LIVE_URL">Live Demo</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-client">Frontend</a> •
-<a href="https://github.com/tanbir78/quick-parcel-delivery-server">Backend</a>
+<a href="">Live Demo</a> •
+<a href="https://github.com/tanbir78/agentgate">Frontend+Backend</a>
 </p>
 </td>
 </tr>
@@ -206,10 +223,6 @@ A full-stack parcel delivery application for managing parcel bookings and delive
   <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <br/>
-
-<a href="https://tanbir78-portfolio1.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
 </div>
 
 <br/>
