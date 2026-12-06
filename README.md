@@ -138,7 +138,7 @@ Customers can explore products, manage carts, place orders, track deliveries, an
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 </p>
 <p align="center">
-<a href="">Live Demo</a> •
+<!-- <a href="">Live Demo</a> • -->
 <a href="https://github.com/tanbir78/mochimart-online-store">Frontend+Backend</a> 
 </p>
 </td>
@@ -164,7 +164,7 @@ A full-stack project management platform for managing workspaces, projects, task
 </p>
   
 <p align="center">
-<a href="">Live Demo</a> •
+<!-- <a href="">Live Demo</a> • -->
 <a href="https://github.com/tanbir78/taskflow-saas">Frontend+Backend</a>
 </p>
 </td>
@@ -177,7 +177,7 @@ A full-stack project management platform for managing workspaces, projects, task
 </a>
 </div>
 <p align="center">
-An enterprise-grade governance gateway for AI agents that provides secure tool execution, policy-based access control, agent identity management, approval workflows, and real-time audit logging.
+An enterprise-grade governance gateway for AI agents that provides secure tool execution, policy-based access control.
 
 </p>
 
@@ -201,7 +201,7 @@ An enterprise-grade governance gateway for AI agents that provides secure tool e
 
 
 <p align="center">
-<a href="">Live Demo</a> •
+<!-- <a href="">Live Demo</a> • -->
 <a href="https://github.com/tanbir78/agentgate">Frontend+Backend</a>
 </p>
 </td>
